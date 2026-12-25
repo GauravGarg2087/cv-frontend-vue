@@ -6,13 +6,13 @@ If you are new to CircuitVerse overall, also read the [main contributing guide](
 
 ## Code of Conduct
 
-We expect all contributors to abide by our [Code of Conduct](https://github.com/CircuitVerse/CircuitVerse/blob/master/code-of-conduct.md). Assume good intentions, be respectful, and if you experience violations, report them via [Slack](https://circuitverse.org/slack).
+We expect all contributors to abide by our [Code of Conduct](https://github.com/CircuitVerse/CircuitVerse/blob/master/code-of-conduct.md). Assume good intentions, be respectful, and if you experience violations, report them via [Slack](https://join.slack.com/t/circuitverse-team/shared_invite/zt-3b3payxys-CpAy7XIbsZlsAEBpPDBYDA).
 
 ## Before You Start
 
 1. Review our [Product Statement](https://github.com/CircuitVerse/CircuitVerse/wiki/Product-Statement) — we focus on circuit simulation, community interaction, and educational tools. We prioritize maintainability, efficient development, and UX over UI complexity.
 2. Check existing issues to avoid duplicates (see [open issues](https://github.com/CircuitVerse/cv-frontend-vue/issues)).
-3. Join [Slack](https://circuitverse.org/slack) or [Discussions](https://github.com/CircuitVerse/CircuitVerse/discussions) for questions.
+3. Join [Slack](https://join.slack.com/t/circuitverse-team/shared_invite/zt-3b3payxys-CpAy7XIbsZlsAEBpPDBYDA) or [Discussions](https://github.com/CircuitVerse/CircuitVerse/discussions) for questions.
 
 ### Versions: v0 and v1
 
@@ -187,7 +187,7 @@ git push origin your-feature-branch
 ## Getting Help
 
 - Comment on the issue/PR with `@username`
-- Ask in [Slack](https://circuitverse.org/slack)
+- Ask in [Slack](https://join.slack.com/t/circuitverse-team/shared_invite/zt-3b3payxys-CpAy7XIbsZlsAEBpPDBYDA)
 - Post in [Discussions](https://github.com/CircuitVerse/CircuitVerse/discussions)
 - Add the `help wanted` label
 
